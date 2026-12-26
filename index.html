@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puranic Quiz — Ramayana, Mahabharata and Purana questions in Malayalam and English</title>
+<meta name="description" content="A bilingual quiz on the Ramayana, Mahabharata, Puranas and Kerala legends, in Malayalam (മലയാളം) and English. Load your own questions from a JSON file for classes and family quiz nights.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1 id="title">Puranic Quiz</h1><p class="ml">പുരാണ ക്വിസ് · Ramayana · Mahabharata · Puranas</p></header>
+<main>
+<section class="card" id="setup">
+  <div class="row">
+    <label class="field">Language<select id="lang"><option value="ml">മലയാളം</option><option value="en">English</option><option value="both">Both</option></select></label>
+    <label class="field">Questions<select id="n"><option>5</option><option selected>10</option><option>20</option><option value="999">All</option></select></label>
+  </div>
+  <div class="cats" id="cats"></div>
+  <div class="row"><button class="primary" id="start" type="button" disabled>Start quiz</button><label class="field">Use your own questions (.json)<input id="file" type="file" accept="application/json,.json"></label></div>
+  <p class="note" id="msg"></p>
+</section>
+<section class="card" id="play" hidden>
+  <div class="row"><span id="pos" class="note"></span><span id="score" class="note"></span></div>
+  <div class="progress"><i id="bar"></i></div>
+  <div id="q"></div>
+  <div class="opts" id="opts"></div>
+  <div class="row"><button class="primary" id="next" type="button" hidden>Next</button><button id="quit" type="button">End quiz</button></div>
+</section>
+<section class="card" id="done" hidden>
+  <div class="big" id="final"></div><p id="praise" style="text-align:center"></p>
+  <h2>Answers</h2><ol id="review"></ol>
+  <div class="row"><button class="primary" id="again" type="button">Play again</button><button id="share" type="button">Share score</button></div>
+</section>
+<section class="card"><h2>Make your own quiz</h2><p class="note">Write a JSON file like <a href="questions.json">questions.json</a>: each question has <code>question</code>, <code>options</code> and <code>answer</code> (the number of the right option, counting from 0). Text can be plain or <code>{"en": "...", "ml": "..."}</code>. Nothing is uploaded.</p></section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/puranic-quiz">Source on GitHub</a> · MIT</footer>
+<script src="quiz.js"></script><script src="app.js"></script>
+</body></html>

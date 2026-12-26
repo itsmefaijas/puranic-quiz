@@ -1,0 +1,926 @@
+{
+ "title": {
+  "en": "Puranic Quiz",
+  "ml": "പുരാണ ക്വിസ്"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who wrote the Ramayana?",
+    "ml": "രാമായണം രചിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Valmiki",
+     "ml": "വാല്മീകി"
+    },
+    {
+     "en": "Vyasa",
+     "ml": "വ്യാസൻ"
+    },
+    {
+     "en": "Kalidasa",
+     "ml": "കാളിദാസൻ"
+    },
+    {
+     "en": "Tulsidas",
+     "ml": "തുളസീദാസ്"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q2",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who is traditionally credited with composing the Mahabharata?",
+    "ml": "മഹാഭാരതം രചിച്ചത് ആര് എന്നാണ് പാരമ്പര്യം?"
+   },
+   "options": [
+    {
+     "en": "Vyasa",
+     "ml": "വ്യാസൻ"
+    },
+    {
+     "en": "Valmiki",
+     "ml": "വാല്മീകി"
+    },
+    {
+     "en": "Narada",
+     "ml": "നാരദൻ"
+    },
+    {
+     "en": "Vasishtha",
+     "ml": "വസിഷ്ഠൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q3",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who was Rama's father?",
+    "ml": "ശ്രീരാമന്റെ അച്ഛൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Dasharatha",
+     "ml": "ദശരഥൻ"
+    },
+    {
+     "en": "Janaka",
+     "ml": "ജനകൻ"
+    },
+    {
+     "en": "Bharata",
+     "ml": "ഭരതൻ"
+    },
+    {
+     "en": "Sugriva",
+     "ml": "സുഗ്രീവൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q4",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which kingdom did Rama belong to?",
+    "ml": "ശ്രീരാമൻ ഏത് രാജ്യത്തിലെ രാജകുമാരനായിരുന്നു?"
+   },
+   "options": [
+    {
+     "en": "Ayodhya",
+     "ml": "അയോധ്യ"
+    },
+    {
+     "en": "Mithila",
+     "ml": "മിഥില"
+    },
+    {
+     "en": "Lanka",
+     "ml": "ലങ്ക"
+    },
+    {
+     "en": "Hastinapura",
+     "ml": "ഹസ്തിനപുരം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q5",
+   "category": "Ramayana",
+   "question": {
+    "en": "How many years was Rama in exile?",
+    "ml": "ശ്രീരാമൻ എത്ര വർഷം വനവാസം അനുഷ്ഠിച്ചു?"
+   },
+   "options": [
+    {
+     "en": "14",
+     "ml": "14"
+    },
+    {
+     "en": "12",
+     "ml": "12"
+    },
+    {
+     "en": "10",
+     "ml": "10"
+    },
+    {
+     "en": "7",
+     "ml": "7"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q6",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which brother went to the forest with Rama?",
+    "ml": "ശ്രീരാമനോടൊപ്പം കാട്ടിലേക്ക് പോയ സഹോദരൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Lakshmana",
+     "ml": "ലക്ഷ്മണൻ"
+    },
+    {
+     "en": "Bharata",
+     "ml": "ഭരതൻ"
+    },
+    {
+     "en": "Shatrughna",
+     "ml": "ശത്രുഘ്നൻ"
+    },
+    {
+     "en": "Vibhishana",
+     "ml": "വിഭീഷണൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q7",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who was Sita's father?",
+    "ml": "സീതയുടെ അച്ഛൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Janaka",
+     "ml": "ജനകൻ"
+    },
+    {
+     "en": "Dasharatha",
+     "ml": "ദശരഥൻ"
+    },
+    {
+     "en": "Drupada",
+     "ml": "ദ്രുപദൻ"
+    },
+    {
+     "en": "Shantanu",
+     "ml": "ശന്തനു"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q8",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who carried Rama's ring to Sita in Lanka?",
+    "ml": "ലങ്കയിൽ സീതയ്ക്ക് ശ്രീരാമന്റെ മോതിരം എത്തിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Hanuman",
+     "ml": "ഹനുമാൻ"
+    },
+    {
+     "en": "Angada",
+     "ml": "അംഗദൻ"
+    },
+    {
+     "en": "Jambavan",
+     "ml": "ജാംബവാൻ"
+    },
+    {
+     "en": "Sugriva",
+     "ml": "സുഗ്രീവൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q9",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which bird fought Ravana to save Sita?",
+    "ml": "സീതയെ രക്ഷിക്കാൻ രാവണനോട് യുദ്ധം ചെയ്ത പക്ഷി ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Jatayu",
+     "ml": "ജടായു"
+    },
+    {
+     "en": "Garuda",
+     "ml": "ഗരുഡൻ"
+    },
+    {
+     "en": "Sampati",
+     "ml": "സമ്പാതി"
+    },
+    {
+     "en": "Kakabhushundi",
+     "ml": "കാകഭുശുണ്ഡി"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q10",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which brother of Ravana joined Rama?",
+    "ml": "രാവണന്റെ ഏത് സഹോദരനാണ് ശ്രീരാമന്റെ പക്ഷം ചേർന്നത്?"
+   },
+   "options": [
+    {
+     "en": "Vibhishana",
+     "ml": "വിഭീഷണൻ"
+    },
+    {
+     "en": "Kumbhakarna",
+     "ml": "കുംഭകർണ്ണൻ"
+    },
+    {
+     "en": "Indrajit",
+     "ml": "ഇന്ദ്രജിത്ത്"
+    },
+    {
+     "en": "Khara",
+     "ml": "ഖരൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q11",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which brother of Ravana is famous for sleeping for months?",
+    "ml": "മാസങ്ങളോളം ഉറങ്ങുന്നതിൽ പ്രസിദ്ധനായ രാവണ സഹോദരൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Kumbhakarna",
+     "ml": "കുംഭകർണ്ണൻ"
+    },
+    {
+     "en": "Vibhishana",
+     "ml": "വിഭീഷണൻ"
+    },
+    {
+     "en": "Maricha",
+     "ml": "മാരീചൻ"
+    },
+    {
+     "en": "Indrajit",
+     "ml": "ഇന്ദ്രജിത്ത്"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q12",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who was Hanuman's mother?",
+    "ml": "ഹനുമാന്റെ അമ്മ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Anjana",
+     "ml": "അഞ്ജന"
+    },
+    {
+     "en": "Kunti",
+     "ml": "കുന്തി"
+    },
+    {
+     "en": "Kaushalya",
+     "ml": "കൗസല്യ"
+    },
+    {
+     "en": "Tara",
+     "ml": "താര"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q13",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was the eldest of the Pandavas?",
+    "ml": "പാണ്ഡവരിൽ മൂത്തയാൾ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Yudhishthira",
+     "ml": "യുധിഷ്ഠിരൻ"
+    },
+    {
+     "en": "Bhima",
+     "ml": "ഭീമൻ"
+    },
+    {
+     "en": "Arjuna",
+     "ml": "അർജ്ജുനൻ"
+    },
+    {
+     "en": "Sahadeva",
+     "ml": "സഹദേവൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q14",
+   "category": "Mahabharata",
+   "question": {
+    "en": "What is Krishna's teaching to Arjuna on the battlefield called?",
+    "ml": "യുദ്ധഭൂമിയിൽ ശ്രീകൃഷ്ണൻ അർജ്ജുനന് നൽകിയ ഉപദേശം എന്ത് പേരിൽ അറിയപ്പെടുന്നു?"
+   },
+   "options": [
+    {
+     "en": "Bhagavad Gita",
+     "ml": "ഭഗവദ്ഗീത"
+    },
+    {
+     "en": "Vishnu Sahasranama",
+     "ml": "വിഷ്ണുസഹസ്രനാമം"
+    },
+    {
+     "en": "Yoga Vasishtha",
+     "ml": "യോഗവാസിഷ്ഠം"
+    },
+    {
+     "en": "Harivamsha",
+     "ml": "ഹരിവംശം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q15",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Where was the Mahabharata war fought?",
+    "ml": "മഹാഭാരത യുദ്ധം നടന്നത് എവിടെ?"
+   },
+   "options": [
+    {
+     "en": "Kurukshetra",
+     "ml": "കുരുക്ഷേത്രം"
+    },
+    {
+     "en": "Ayodhya",
+     "ml": "അയോധ്യ"
+    },
+    {
+     "en": "Dwaraka",
+     "ml": "ദ്വാരക"
+    },
+    {
+     "en": "Indraprastha",
+     "ml": "ഇന്ദ്രപ്രസ്ഥം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q16",
+   "category": "Mahabharata",
+   "question": {
+    "en": "How many days did the Kurukshetra war last?",
+    "ml": "കുരുക്ഷേത്ര യുദ്ധം എത്ര ദിവസം നീണ്ടു?"
+   },
+   "options": [
+    {
+     "en": "18",
+     "ml": "18"
+    },
+    {
+     "en": "12",
+     "ml": "12"
+    },
+    {
+     "en": "14",
+     "ml": "14"
+    },
+    {
+     "en": "30",
+     "ml": "30"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q17",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was the eldest of the Kauravas?",
+    "ml": "കൗരവരിൽ മൂത്തയാൾ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Duryodhana",
+     "ml": "ദുര്യോധനൻ"
+    },
+    {
+     "en": "Dushasana",
+     "ml": "ദുശ്ശാസനൻ"
+    },
+    {
+     "en": "Karna",
+     "ml": "കർണ്ണൻ"
+    },
+    {
+     "en": "Shakuni",
+     "ml": "ശകുനി"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q18",
+   "category": "Mahabharata",
+   "question": {
+    "en": "What was Bhishma's name at birth?",
+    "ml": "ഭീഷ്മരുടെ ജന്മനാമം എന്ത്?"
+   },
+   "options": [
+    {
+     "en": "Devavrata",
+     "ml": "ദേവവ്രതൻ"
+    },
+    {
+     "en": "Vichitravirya",
+     "ml": "വിചിത്രവീര്യൻ"
+    },
+    {
+     "en": "Chitrangada",
+     "ml": "ചിത്രാംഗദൻ"
+    },
+    {
+     "en": "Shantanu",
+     "ml": "ശന്തനു"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q19",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was Karna's mother?",
+    "ml": "കർണ്ണന്റെ അമ്മ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Kunti",
+     "ml": "കുന്തി"
+    },
+    {
+     "en": "Gandhari",
+     "ml": "ഗാന്ധാരി"
+    },
+    {
+     "en": "Madri",
+     "ml": "മാദ്രി"
+    },
+    {
+     "en": "Draupadi",
+     "ml": "ദ്രൗപദി"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q20",
+   "category": "Mahabharata",
+   "question": {
+    "en": "What was the name of Arjuna's bow?",
+    "ml": "അർജ്ജുനന്റെ വില്ലിന്റെ പേര് എന്ത്?"
+   },
+   "options": [
+    {
+     "en": "Gandiva",
+     "ml": "ഗാണ്ഡീവം"
+    },
+    {
+     "en": "Pinaka",
+     "ml": "പിനാകം"
+    },
+    {
+     "en": "Sharanga",
+     "ml": "ശാർങ്ഗം"
+    },
+    {
+     "en": "Kodanda",
+     "ml": "കോദണ്ഡം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q21",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who taught archery to the Pandavas and Kauravas?",
+    "ml": "പാണ്ഡവർക്കും കൗരവർക്കും അസ്ത്രവിദ്യ പഠിപ്പിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Drona",
+     "ml": "ദ്രോണർ"
+    },
+    {
+     "en": "Bhishma",
+     "ml": "ഭീഷ്മർ"
+    },
+    {
+     "en": "Kripa",
+     "ml": "കൃപർ"
+    },
+    {
+     "en": "Parashurama",
+     "ml": "പരശുരാമൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q22",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was Draupadi's father?",
+    "ml": "ദ്രൗപദിയുടെ അച്ഛൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Drupada",
+     "ml": "ദ്രുപദൻ"
+    },
+    {
+     "en": "Virata",
+     "ml": "വിരാടൻ"
+    },
+    {
+     "en": "Janaka",
+     "ml": "ജനകൻ"
+    },
+    {
+     "en": "Shalya",
+     "ml": "ശല്യൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q23",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Whose son was Abhimanyu?",
+    "ml": "അഭിമന്യു ആരുടെ മകനാണ്?"
+   },
+   "options": [
+    {
+     "en": "Arjuna",
+     "ml": "അർജ്ജുനൻ"
+    },
+    {
+     "en": "Bhima",
+     "ml": "ഭീമൻ"
+    },
+    {
+     "en": "Karna",
+     "ml": "കർണ്ണൻ"
+    },
+    {
+     "en": "Nakula",
+     "ml": "നകുലൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q24",
+   "category": "Puranas",
+   "question": {
+    "en": "Who killed the cruel king Kamsa?",
+    "ml": "ക്രൂരനായ കംസനെ വധിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Krishna",
+     "ml": "ശ്രീകൃഷ്ണൻ"
+    },
+    {
+     "en": "Balarama",
+     "ml": "ബലരാമൻ"
+    },
+    {
+     "en": "Arjuna",
+     "ml": "അർജ്ജുനൻ"
+    },
+    {
+     "en": "Bhima",
+     "ml": "ഭീമൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q25",
+   "category": "Puranas",
+   "question": {
+    "en": "What is the vehicle of Lord Ganesha?",
+    "ml": "ഗണപതിയുടെ വാഹനം എന്ത്?"
+   },
+   "options": [
+    {
+     "en": "Mouse",
+     "ml": "മൂഷികൻ"
+    },
+    {
+     "en": "Peacock",
+     "ml": "മയിൽ"
+    },
+    {
+     "en": "Swan",
+     "ml": "ഹംസം"
+    },
+    {
+     "en": "Bull",
+     "ml": "കാള"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q26",
+   "category": "Puranas",
+   "question": {
+    "en": "What is the vehicle of Lord Vishnu?",
+    "ml": "മഹാവിഷ്ണുവിന്റെ വാഹനം എന്ത്?"
+   },
+   "options": [
+    {
+     "en": "Garuda",
+     "ml": "ഗരുഡൻ"
+    },
+    {
+     "en": "Nandi",
+     "ml": "നന്ദി"
+    },
+    {
+     "en": "Airavata",
+     "ml": "ഐരാവതം"
+    },
+    {
+     "en": "Swan",
+     "ml": "ഹംസം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q27",
+   "category": "Puranas",
+   "question": {
+    "en": "Which mountain was used to churn the ocean of milk?",
+    "ml": "പാലാഴി കടയാൻ ഉപയോഗിച്ച പർവ്വതം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Mandara",
+     "ml": "മന്ദരം"
+    },
+    {
+     "en": "Kailasa",
+     "ml": "കൈലാസം"
+    },
+    {
+     "en": "Meru",
+     "ml": "മേരു"
+    },
+    {
+     "en": "Govardhana",
+     "ml": "ഗോവർദ്ധനം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q28",
+   "category": "Puranas",
+   "question": {
+    "en": "Which serpent was used as the rope when the ocean was churned?",
+    "ml": "പാലാഴി കടയുമ്പോൾ കയറായി ഉപയോഗിച്ച സർപ്പം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Vasuki",
+     "ml": "വാസുകി"
+    },
+    {
+     "en": "Ananta",
+     "ml": "അനന്തൻ"
+    },
+    {
+     "en": "Kaliya",
+     "ml": "കാളിയൻ"
+    },
+    {
+     "en": "Takshaka",
+     "ml": "തക്ഷകൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q29",
+   "category": "Puranas",
+   "question": {
+    "en": "Narasimha killed which demon king?",
+    "ml": "നരസിംഹം വധിച്ച അസുര രാജാവ് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Hiranyakashipu",
+     "ml": "ഹിരണ്യകശിപു"
+    },
+    {
+     "en": "Ravana",
+     "ml": "രാവണൻ"
+    },
+    {
+     "en": "Mahishasura",
+     "ml": "മഹിഷാസുരൻ"
+    },
+    {
+     "en": "Bali",
+     "ml": "ബലി"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q30",
+   "category": "Puranas",
+   "question": {
+    "en": "What are the ten avatars of Vishnu called together?",
+    "ml": "മഹാവിഷ്ണുവിന്റെ പത്ത് അവതാരങ്ങളെ ഒന്നിച്ച് എന്ത് പറയുന്നു?"
+   },
+   "options": [
+    {
+     "en": "Dashavatara",
+     "ml": "ദശാവതാരം"
+    },
+    {
+     "en": "Navagraha",
+     "ml": "നവഗ്രഹം"
+    },
+    {
+     "en": "Saptarishi",
+     "ml": "സപ്തർഷി"
+    },
+    {
+     "en": "Ashtadikpala",
+     "ml": "അഷ്ടദിക്പാലകർ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q31",
+   "category": "Kerala",
+   "question": {
+    "en": "Onam celebrates the yearly visit of which king?",
+    "ml": "ഓണം ഏത് രാജാവിന്റെ വരവിനെ ആഘോഷിക്കുന്നു?"
+   },
+   "options": [
+    {
+     "en": "Mahabali",
+     "ml": "മഹാബലി"
+    },
+    {
+     "en": "Ravana",
+     "ml": "രാവണൻ"
+    },
+    {
+     "en": "Harishchandra",
+     "ml": "ഹരിശ്ചന്ദ്രൻ"
+    },
+    {
+     "en": "Bharata",
+     "ml": "ഭരതൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q32",
+   "category": "Kerala",
+   "question": {
+    "en": "Which avatar of Vishnu sent Mahabali to the netherworld?",
+    "ml": "മഹാബലിയെ പാതാളത്തിലേക്ക് അയച്ച വിഷ്ണു അവതാരം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Vamana",
+     "ml": "വാമനൻ"
+    },
+    {
+     "en": "Narasimha",
+     "ml": "നരസിംഹം"
+    },
+    {
+     "en": "Parashurama",
+     "ml": "പരശുരാമൻ"
+    },
+    {
+     "en": "Matsya",
+     "ml": "മത്സ്യം"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q33",
+   "category": "Kerala",
+   "question": {
+    "en": "According to legend, who raised Kerala from the sea by throwing his axe?",
+    "ml": "ഐതിഹ്യമനുസരിച്ച് മഴു എറിഞ്ഞ് കടലിൽ നിന്ന് കേരളം ഉയർത്തിയത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Parashurama",
+     "ml": "പരശുരാമൻ"
+    },
+    {
+     "en": "Vamana",
+     "ml": "വാമനൻ"
+    },
+    {
+     "en": "Balarama",
+     "ml": "ബലരാമൻ"
+    },
+    {
+     "en": "Agastya",
+     "ml": "അഗസ്ത്യൻ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q34",
+   "category": "Kerala",
+   "question": {
+    "en": "Who wrote Adhyatma Ramayanam Kilippattu in Malayalam?",
+    "ml": "മലയാളത്തിൽ അധ്യാത്മ രാമായണം കിളിപ്പാട്ട് രചിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Thunchaththu Ezhuthachan",
+     "ml": "തുഞ്ചത്ത് എഴുത്തച്ഛൻ"
+    },
+    {
+     "en": "Kunchan Nambiar",
+     "ml": "കുഞ്ചൻ നമ്പ്യാർ"
+    },
+    {
+     "en": "Cherusseri",
+     "ml": "ചെറുശ്ശേരി"
+    },
+    {
+     "en": "Kumaran Asan",
+     "ml": "കുമാരനാശാൻ"
+    }
+   ],
+   "answer": 0
+  }
+ ]
+}

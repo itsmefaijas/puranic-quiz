@@ -1,0 +1,1 @@
+{ "name": "puranic-quiz", "version": "1.0.0", "private": true, "description": "Bilingual Malayalam/English quiz on Puranic stories with JSON question files", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }
