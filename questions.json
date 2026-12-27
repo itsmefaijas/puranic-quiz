@@ -29,7 +29,8 @@
      "ml": "തുളസീദാസ്"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q2",
@@ -56,7 +57,8 @@
      "ml": "വസിഷ്ഠൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q3",
@@ -83,7 +85,8 @@
      "ml": "സുഗ്രീവൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q4",
@@ -110,7 +113,8 @@
      "ml": "ഹസ്തിനപുരം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q5",
@@ -137,7 +141,8 @@
      "ml": "7"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q6",
@@ -164,7 +169,8 @@
      "ml": "വിഭീഷണൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q7",
@@ -191,7 +197,8 @@
      "ml": "ശന്തനു"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q8",
@@ -218,7 +225,8 @@
      "ml": "സുഗ്രീവൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q9",
@@ -245,7 +253,8 @@
      "ml": "കാകഭുശുണ്ഡി"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q10",
@@ -272,7 +281,8 @@
      "ml": "ഖരൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q11",
@@ -299,7 +309,8 @@
      "ml": "ഇന്ദ്രജിത്ത്"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q12",
@@ -326,7 +337,8 @@
      "ml": "താര"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q13",
@@ -353,7 +365,8 @@
      "ml": "സഹദേവൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q14",
@@ -380,7 +393,8 @@
      "ml": "ഹരിവംശം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q15",
@@ -407,7 +421,8 @@
      "ml": "ഇന്ദ്രപ്രസ്ഥം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q16",
@@ -434,7 +449,8 @@
      "ml": "30"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q17",
@@ -461,7 +477,8 @@
      "ml": "ശകുനി"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q18",
@@ -488,7 +505,8 @@
      "ml": "ശന്തനു"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q19",
@@ -515,7 +533,8 @@
      "ml": "ദ്രൗപദി"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q20",
@@ -542,7 +561,8 @@
      "ml": "കോദണ്ഡം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q21",
@@ -569,7 +589,8 @@
      "ml": "പരശുരാമൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q22",
@@ -596,7 +617,8 @@
      "ml": "ശല്യൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q23",
@@ -623,7 +645,8 @@
      "ml": "നകുലൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q24",
@@ -650,7 +673,8 @@
      "ml": "ഭീമൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q25",
@@ -677,7 +701,8 @@
      "ml": "കാള"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q26",
@@ -704,7 +729,8 @@
      "ml": "ഹംസം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q27",
@@ -731,7 +757,8 @@
      "ml": "ഗോവർദ്ധനം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q28",
@@ -758,7 +785,8 @@
      "ml": "തക്ഷകൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
   },
   {
    "id": "q29",
@@ -785,7 +813,8 @@
      "ml": "ബലി"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q30",
@@ -812,7 +841,8 @@
      "ml": "അഷ്ടദിക്പാലകർ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q31",
@@ -839,7 +869,8 @@
      "ml": "ഭരതൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "easy"
   },
   {
    "id": "q32",
@@ -866,7 +897,8 @@
      "ml": "മത്സ്യം"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q33",
@@ -893,7 +925,8 @@
      "ml": "അഗസ്ത്യൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "medium"
   },
   {
    "id": "q34",
@@ -920,7 +953,848 @@
      "ml": "കുമാരനാശാൻ"
     }
    ],
-   "answer": 0
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "r1",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who was Rama's mother?",
+    "ml": "ശ്രീരാമന്റെ അമ്മ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Kausalya",
+     "ml": "കൗസല്യ"
+    },
+    {
+     "en": "Kaikeyi",
+     "ml": "കൈകേയി"
+    },
+    {
+     "en": "Sumitra",
+     "ml": "സുമിത്ര"
+    },
+    {
+     "en": "Mandodari",
+     "ml": "മണ്ഡോദരി"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "r2",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which queen asked for Rama to be sent into exile?",
+    "ml": "ശ്രീരാമനെ വനവാസത്തിന് അയയ്ക്കാൻ ആവശ്യപ്പെട്ട രാജ്ഞി ആര്?"
+   },
+   "options": [
+    {
+     "en": "Kaikeyi",
+     "ml": "കൈകേയി"
+    },
+    {
+     "en": "Kausalya",
+     "ml": "കൗസല്യ"
+    },
+    {
+     "en": "Sumitra",
+     "ml": "സുമിത്ര"
+    },
+    {
+     "en": "Urmila",
+     "ml": "ഊർമ്മിള"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "r3",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who was Ravana's wife?",
+    "ml": "രാവണന്റെ ഭാര്യ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Mandodari",
+     "ml": "മണ്ഡോദരി"
+    },
+    {
+     "en": "Shurpanakha",
+     "ml": "ശൂർപ്പണഖ"
+    },
+    {
+     "en": "Trijata",
+     "ml": "ത്രിജട"
+    },
+    {
+     "en": "Urmila",
+     "ml": "ഊർമ്മിള"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "r4",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which sister of Ravana had her nose cut by Lakshmana?",
+    "ml": "ലക്ഷ്മണൻ മൂക്ക് മുറിച്ച രാവണന്റെ സഹോദരി ആര്?"
+   },
+   "options": [
+    {
+     "en": "Shurpanakha",
+     "ml": "ശൂർപ്പണഖ"
+    },
+    {
+     "en": "Tataka",
+     "ml": "താടക"
+    },
+    {
+     "en": "Mandodari",
+     "ml": "മണ്ഡോദരി"
+    },
+    {
+     "en": "Trijata",
+     "ml": "ത്രിജട"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "r5",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who took the form of a golden deer to lure Sita?",
+    "ml": "സ്വർണ്ണമാനായി വന്ന് സീതയെ മോഹിപ്പിച്ചത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Maricha",
+     "ml": "മാരീചൻ"
+    },
+    {
+     "en": "Subahu",
+     "ml": "സുബാഹു"
+    },
+    {
+     "en": "Khara",
+     "ml": "ഖരൻ"
+    },
+    {
+     "en": "Akampana",
+     "ml": "അകമ്പനൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "r6",
+   "category": "Ramayana",
+   "question": {
+    "en": "Who were Rama's twin sons?",
+    "ml": "ശ്രീരാമന്റെ ഇരട്ട മക്കൾ ആരെല്ലാം?"
+   },
+   "options": [
+    {
+     "en": "Lava and Kusha",
+     "ml": "ലവനും കുശനും"
+    },
+    {
+     "en": "Bharata and Shatrughna",
+     "ml": "ഭരതനും ശത്രുഘ്നനും"
+    },
+    {
+     "en": "Nakula and Sahadeva",
+     "ml": "നകുലനും സഹദേവനും"
+    },
+    {
+     "en": "Angada and Jambavan",
+     "ml": "അംഗദനും ജാംബവാനും"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "r7",
+   "category": "Ramayana",
+   "question": {
+    "en": "Which monkey king became Rama's ally?",
+    "ml": "ശ്രീരാമന്റെ സഖ്യത്തിലായ വാനരരാജാവ് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Sugriva",
+     "ml": "സുഗ്രീവൻ"
+    },
+    {
+     "en": "Vali",
+     "ml": "ബാലി"
+    },
+    {
+     "en": "Angada",
+     "ml": "അംഗദൻ"
+    },
+    {
+     "en": "Nala",
+     "ml": "നളൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "r8",
+   "category": "Ramayana",
+   "question": {
+    "en": "Where was Sita kept in Lanka?",
+    "ml": "ലങ്കയിൽ സീതയെ പാർപ്പിച്ചത് എവിടെ?"
+   },
+   "options": [
+    {
+     "en": "Ashoka Vatika",
+     "ml": "അശോകവനിക"
+    },
+    {
+     "en": "Panchavati",
+     "ml": "പഞ്ചവടി"
+    },
+    {
+     "en": "Kishkindha",
+     "ml": "കിഷ്കിന്ധ"
+    },
+    {
+     "en": "Chitrakoota",
+     "ml": "ചിത്രകൂടം"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "m1",
+   "category": "Mahabharata",
+   "question": {
+    "en": "How many Pandava brothers were there?",
+    "ml": "പാണ്ഡവർ എത്ര സഹോദരന്മാർ?"
+   },
+   "options": [
+    {
+     "en": "5",
+     "ml": "5"
+    },
+    {
+     "en": "3",
+     "ml": "3"
+    },
+    {
+     "en": "7",
+     "ml": "7"
+    },
+    {
+     "en": "100",
+     "ml": "100"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "m2",
+   "category": "Mahabharata",
+   "question": {
+    "en": "How many Kaurava brothers are there said to be?",
+    "ml": "കൗരവർ എത്ര സഹോദരന്മാർ എന്നാണ് പറയുന്നത്?"
+   },
+   "options": [
+    {
+     "en": "100",
+     "ml": "100"
+    },
+    {
+     "en": "5",
+     "ml": "5"
+    },
+    {
+     "en": "50",
+     "ml": "50"
+    },
+    {
+     "en": "1000",
+     "ml": "1000"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "m3",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was Arjuna's charioteer in the war?",
+    "ml": "യുദ്ധത്തിൽ അർജ്ജുനന്റെ തേരാളി ആര്?"
+   },
+   "options": [
+    {
+     "en": "Krishna",
+     "ml": "ശ്രീകൃഷ്ണൻ"
+    },
+    {
+     "en": "Shalya",
+     "ml": "ശല്യർ"
+    },
+    {
+     "en": "Sanjaya",
+     "ml": "സഞ്ജയൻ"
+    },
+    {
+     "en": "Bhima",
+     "ml": "ഭീമൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "m4",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who described the war to the blind king Dhritarashtra?",
+    "ml": "അന്ധനായ ധൃതരാഷ്ട്രർക്ക് യുദ്ധവിവരം പറഞ്ഞുകൊടുത്തത് ആര്?"
+   },
+   "options": [
+    {
+     "en": "Sanjaya",
+     "ml": "സഞ്ജയൻ"
+    },
+    {
+     "en": "Vidura",
+     "ml": "വിദുരർ"
+    },
+    {
+     "en": "Shakuni",
+     "ml": "ശകുനി"
+    },
+    {
+     "en": "Kripa",
+     "ml": "കൃപർ"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "m5",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was the father of the Kauravas?",
+    "ml": "കൗരവരുടെ അച്ഛൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Dhritarashtra",
+     "ml": "ധൃതരാഷ്ട്രർ"
+    },
+    {
+     "en": "Pandu",
+     "ml": "പാണ്ഡു"
+    },
+    {
+     "en": "Vidura",
+     "ml": "വിദുരർ"
+    },
+    {
+     "en": "Bhishma",
+     "ml": "ഭീഷ്മർ"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "m6",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Who was the mother of the Kauravas?",
+    "ml": "കൗരവരുടെ അമ്മ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Gandhari",
+     "ml": "ഗാന്ധാരി"
+    },
+    {
+     "en": "Kunti",
+     "ml": "കുന്തി"
+    },
+    {
+     "en": "Madri",
+     "ml": "മാദ്രി"
+    },
+    {
+     "en": "Satyavati",
+     "ml": "സത്യവതി"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "m7",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Which Pandava was famous for his strength and his mace?",
+    "ml": "കരുത്തിനും ഗദയ്ക്കും പേരുകേട്ട പാണ്ഡവൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Bhima",
+     "ml": "ഭീമൻ"
+    },
+    {
+     "en": "Nakula",
+     "ml": "നകുലൻ"
+    },
+    {
+     "en": "Sahadeva",
+     "ml": "സഹദേവൻ"
+    },
+    {
+     "en": "Yudhishthira",
+     "ml": "യുധിഷ്ഠിരൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "m8",
+   "category": "Mahabharata",
+   "question": {
+    "en": "Which uncle of the Kauravas is known for the game of dice?",
+    "ml": "ചൂതുകളിക്ക് പേരുകേട്ട കൗരവരുടെ അമ്മാവൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Shakuni",
+     "ml": "ശകുനി"
+    },
+    {
+     "en": "Shalya",
+     "ml": "ശല്യർ"
+    },
+    {
+     "en": "Drupada",
+     "ml": "ദ്രുപദൻ"
+    },
+    {
+     "en": "Virata",
+     "ml": "വിരാടൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "m9",
+   "category": "Mahabharata",
+   "question": {
+    "en": "In legend, who wrote down the Mahabharata as Vyasa recited it?",
+    "ml": "വ്യാസൻ പറഞ്ഞുകൊടുത്ത മഹാഭാരതം എഴുതിയെടുത്തത് ആര് എന്നാണ് ഐതിഹ്യം?"
+   },
+   "options": [
+    {
+     "en": "Ganesha",
+     "ml": "ഗണപതി"
+    },
+    {
+     "en": "Hanuman",
+     "ml": "ഹനുമാൻ"
+    },
+    {
+     "en": "Narada",
+     "ml": "നാരദൻ"
+    },
+    {
+     "en": "Brahma",
+     "ml": "ബ്രഹ്മാവ്"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "p1",
+   "category": "Puranas",
+   "question": {
+    "en": "What is the vehicle of Lord Shiva?",
+    "ml": "ശിവന്റെ വാഹനം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Nandi the bull",
+     "ml": "നന്ദി (കാള)"
+    },
+    {
+     "en": "Garuda",
+     "ml": "ഗരുഡൻ"
+    },
+    {
+     "en": "Mouse",
+     "ml": "എലി"
+    },
+    {
+     "en": "Peacock",
+     "ml": "മയിൽ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "p2",
+   "category": "Puranas",
+   "question": {
+    "en": "What is the vehicle of Lord Murugan?",
+    "ml": "മുരുകന്റെ വാഹനം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Peacock",
+     "ml": "മയിൽ"
+    },
+    {
+     "en": "Swan",
+     "ml": "അരയന്നം"
+    },
+    {
+     "en": "Bull",
+     "ml": "കാള"
+    },
+    {
+     "en": "Mouse",
+     "ml": "എലി"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "p3",
+   "category": "Puranas",
+   "question": {
+    "en": "What is the vehicle of Goddess Saraswati?",
+    "ml": "സരസ്വതിയുടെ വാഹനം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Swan",
+     "ml": "അരയന്നം"
+    },
+    {
+     "en": "Owl",
+     "ml": "മൂങ്ങ"
+    },
+    {
+     "en": "Lion",
+     "ml": "സിംഹം"
+    },
+    {
+     "en": "Peacock",
+     "ml": "മയിൽ"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "p4",
+   "category": "Puranas",
+   "question": {
+    "en": "Which young devotee did Narasimha protect?",
+    "ml": "നരസിംഹം രക്ഷിച്ച ബാലഭക്തൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Prahlada",
+     "ml": "പ്രഹ്ലാദൻ"
+    },
+    {
+     "en": "Dhruva",
+     "ml": "ധ്രുവൻ"
+    },
+    {
+     "en": "Markandeya",
+     "ml": "മാർക്കണ്ഡേയൻ"
+    },
+    {
+     "en": "Nachiketa",
+     "ml": "നചികേതസ്സ്"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "p5",
+   "category": "Puranas",
+   "question": {
+    "en": "Which child devotee became the Pole Star?",
+    "ml": "ധ്രുവനക്ഷത്രമായി മാറിയ ബാലഭക്തൻ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Dhruva",
+     "ml": "ധ്രുവൻ"
+    },
+    {
+     "en": "Prahlada",
+     "ml": "പ്രഹ്ലാദൻ"
+    },
+    {
+     "en": "Markandeya",
+     "ml": "മാർക്കണ്ഡേയൻ"
+    },
+    {
+     "en": "Bharata",
+     "ml": "ഭരതൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "p6",
+   "category": "Puranas",
+   "question": {
+    "en": "Which avatar of Vishnu took the form of a fish?",
+    "ml": "മത്സ്യരൂപത്തിലുള്ള വിഷ്ണുവിന്റെ അവതാരം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Matsya",
+     "ml": "മത്സ്യം"
+    },
+    {
+     "en": "Kurma",
+     "ml": "കൂർമ്മം"
+    },
+    {
+     "en": "Varaha",
+     "ml": "വരാഹം"
+    },
+    {
+     "en": "Vamana",
+     "ml": "വാമനൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "p7",
+   "category": "Puranas",
+   "question": {
+    "en": "Which tortoise avatar of Vishnu held up Mount Mandara during the churning?",
+    "ml": "പാലാഴിമഥനത്തിൽ മന്ദരപർവ്വതം താങ്ങിയ ആമയുടെ രൂപത്തിലുള്ള അവതാരം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Kurma",
+     "ml": "കൂർമ്മം"
+    },
+    {
+     "en": "Matsya",
+     "ml": "മത്സ്യം"
+    },
+    {
+     "en": "Varaha",
+     "ml": "വരാഹം"
+    },
+    {
+     "en": "Narasimha",
+     "ml": "നരസിംഹം"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "p8",
+   "category": "Puranas",
+   "question": {
+    "en": "What nectar of immortality came out of the churning of the ocean?",
+    "ml": "പാലാഴിമഥനത്തിൽ ലഭിച്ച അമരത്വം നൽകുന്ന പാനീയം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Amrita",
+     "ml": "അമൃത്"
+    },
+    {
+     "en": "Halahala",
+     "ml": "ഹാലാഹലം"
+    },
+    {
+     "en": "Kamadhenu",
+     "ml": "കാമധേനു"
+    },
+    {
+     "en": "Kalpavriksha",
+     "ml": "കല്പവൃക്ഷം"
+    }
+   ],
+   "answer": 0,
+   "level": "medium"
+  },
+  {
+   "id": "k1",
+   "category": "Kerala",
+   "question": {
+    "en": "In which Malayalam month is Onam celebrated?",
+    "ml": "ഓണം ഏത് മലയാള മാസത്തിലാണ്?"
+   },
+   "options": [
+    {
+     "en": "Chingam",
+     "ml": "ചിങ്ങം"
+    },
+    {
+     "en": "Medam",
+     "ml": "മേടം"
+    },
+    {
+     "en": "Kanni",
+     "ml": "കന്നി"
+    },
+    {
+     "en": "Makaram",
+     "ml": "മകരം"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "k2",
+   "category": "Kerala",
+   "question": {
+    "en": "What is the flower carpet made for Onam called?",
+    "ml": "ഓണത്തിന് പൂക്കൾ കൊണ്ട് ഒരുക്കുന്ന അലങ്കാരം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Pookkalam",
+     "ml": "പൂക്കളം"
+    },
+    {
+     "en": "Rangoli",
+     "ml": "രംഗോലി"
+    },
+    {
+     "en": "Kolam",
+     "ml": "കോലം"
+    },
+    {
+     "en": "Alpana",
+     "ml": "അൽപന"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "k3",
+   "category": "Kerala",
+   "question": {
+    "en": "Which snake boat race is famous in the Onam season?",
+    "ml": "ഓണക്കാലത്ത് പ്രശസ്തമായ ചുണ്ടൻ വള്ളങ്ങളുടെ മത്സരം ഏത്?"
+   },
+   "options": [
+    {
+     "en": "Vallam Kali",
+     "ml": "വള്ളംകളി"
+    },
+    {
+     "en": "Kathakali",
+     "ml": "കഥകളി"
+    },
+    {
+     "en": "Theyyam",
+     "ml": "തെയ്യം"
+    },
+    {
+     "en": "Pulikali",
+     "ml": "പുലിക്കളി"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
+  },
+  {
+   "id": "k4",
+   "category": "Kerala",
+   "question": {
+    "en": "In which Malayalam month does Vishu fall?",
+    "ml": "വിഷു ഏത് മലയാള മാസത്തിലാണ്?"
+   },
+   "options": [
+    {
+     "en": "Medam",
+     "ml": "മേടം"
+    },
+    {
+     "en": "Chingam",
+     "ml": "ചിങ്ങം"
+    },
+    {
+     "en": "Kanni",
+     "ml": "കന്നി"
+    },
+    {
+     "en": "Dhanu",
+     "ml": "ധനു"
+    }
+   ],
+   "answer": 0,
+   "level": "hard"
+  },
+  {
+   "id": "k5",
+   "category": "Kerala",
+   "question": {
+    "en": "Who is the deity of Sabarimala?",
+    "ml": "ശബരിമലയിലെ പ്രതിഷ്ഠ ആര്?"
+   },
+   "options": [
+    {
+     "en": "Ayyappa",
+     "ml": "അയ്യപ്പൻ"
+    },
+    {
+     "en": "Murugan",
+     "ml": "മുരുകൻ"
+    },
+    {
+     "en": "Ganesha",
+     "ml": "ഗണപതി"
+    },
+    {
+     "en": "Hanuman",
+     "ml": "ഹനുമാൻ"
+    }
+   ],
+   "answer": 0,
+   "level": "easy"
   }
  ]
 }

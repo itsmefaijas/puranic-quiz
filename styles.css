@@ -101,3 +101,12 @@ footer a{color:var(--blue);font-weight:600}
 .cats{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
 .big{font-size:2.6rem;font-weight:800;text-align:center}
 ol#review li{margin-bottom:.4rem}
+
+/* v3 features */
+.turn{font-weight:700;color:var(--blue)}.timer{margin-inline-start:auto;font:700 1.2rem ui-monospace,monospace;padding:.2rem .7rem;border-radius:999px;background:rgba(30,159,230,.12)}.timer.low{background:var(--err);color:#fff}
+.opts .gone{opacity:.25;text-decoration:line-through}
+.teamres{text-align:center;font-weight:700;font-size:1.1rem;margin:.6rem 0}
+#dailyCard #dq{font-size:1.15rem;margin-bottom:.6rem}#dopts{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.mlist li{margin:.3rem 0}.mini{padding:0 .45rem;font-size:.75rem;margin-inline-start:.4rem}
+.sheet{display:none}
+@media print{body.printSheet>*:not(.sheet){display:none!important}body.printSheet .sheet{display:block;color:#000}.sheet li{margin:0 0 5mm;break-inside:avoid}.popts{display:grid;grid-template-columns:1fr 1fr;gap:1mm 6mm;margin-top:1mm}.key{margin-top:8mm;border-top:1px solid #999;padding-top:3mm;font-size:12px}}

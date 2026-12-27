@@ -19,25 +19,40 @@
   <div class="row">
     <label class="field">Language<select id="lang"><option value="ml">മലയാളം</option><option value="en">English</option><option value="both">Both</option></select></label>
     <label class="field">Questions<select id="n"><option>5</option><option selected>10</option><option>20</option><option value="999">All</option></select></label>
+    <label class="field">Level<select id="level"><option value="all">All levels</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label>
+    <label class="field">Play<select id="mode"><option value="solo">On my own</option><option value="timed">Against the clock (20 sec)</option><option value="teams">Two teams take turns</option></select></label>
   </div>
+  <div class="row" id="teamRow" hidden><label class="field">Team 1<input id="t1" value="Team 1" maxlength="20"></label><label class="field">Team 2<input id="t2" value="Team 2" maxlength="20"></label></div>
   <div class="cats" id="cats"></div>
   <div class="row"><button class="primary" id="start" type="button" disabled>Start quiz</button><label class="field">Use your own questions (.json)<input id="file" type="file" accept="application/json,.json"></label></div>
   <p class="note" id="msg"></p>
+  <div class="row"><button id="print" type="button">Print a question sheet with answers</button></div>
+  <div id="bests" class="note"></div>
 </section>
+<section class="card" id="dailyCard"><h2>Question of the day <span class="ml">ഇന്നത്തെ ചോദ്യം</span></h2><div id="dq"></div><div class="opts" id="dopts"></div><p class="note" id="dmsg"></p></section>
 <section class="card" id="play" hidden>
-  <div class="row"><span id="pos" class="note"></span><span id="score" class="note"></span></div>
+  <div class="row"><span id="pos" class="note"></span><span id="score" class="note"></span><span id="turn" class="turn"></span><span id="timer" class="timer" hidden></span></div>
   <div class="progress"><i id="bar"></i></div>
   <div id="q"></div>
   <div class="opts" id="opts"></div>
-  <div class="row"><button class="primary" id="next" type="button" hidden>Next</button><button id="quit" type="button">End quiz</button></div>
+  <div class="row"><button class="primary" id="next" type="button" hidden>Next</button><button id="fifty" type="button">50:50 (once)</button><button id="quit" type="button">End quiz</button></div>
 </section>
 <section class="card" id="done" hidden>
   <div class="big" id="final"></div><p id="praise" style="text-align:center"></p>
   <h2>Answers</h2><ol id="review"></ol>
-  <div class="row"><button class="primary" id="again" type="button">Play again</button><button id="share" type="button">Share score</button></div>
+  <div class="teamres" id="teamRes"></div>
+  <div class="row"><button class="primary" id="again" type="button">Play again</button><button id="retry" type="button">Try the wrong ones again</button><button id="share" type="button">Share score</button></div>
+</section>
+<section class="card"><h2>Write your own questions</h2>
+  <div class="row"><label class="field">Question (English)<input id="mEn"></label><label class="field">Question (മലയാളം)<input id="mMl" class="ml"></label></div>
+  <div id="mOpts"></div>
+  <div class="row"><label class="field">Right answer<select id="mAns"><option value="0">Option A</option><option value="1">Option B</option><option value="2">Option C</option><option value="3">Option D</option></select></label><label class="field">Topic<input id="mCat" placeholder="My questions"></label><label class="field">Level<select id="mLvl"><option>easy</option><option selected>medium</option><option>hard</option></select></label></div>
+  <div class="row"><button class="primary" id="mAdd" type="button">Add question</button><button id="mUse" type="button" disabled>Play my questions</button><button id="mDl" type="button" disabled>Download quiz file</button><span class="note" id="mMsg"></span></div>
+  <ol id="mList" class="mlist"></ol>
 </section>
 <section class="card"><h2>Make your own quiz</h2><p class="note">Write a JSON file like <a href="questions.json">questions.json</a>: each question has <code>question</code>, <code>options</code> and <code>answer</code> (the number of the right option, counting from 0). Text can be plain or <code>{"en": "...", "ml": "..."}</code>. Nothing is uploaded.</p></section>
 </main>
+<div id="sheet" class="sheet" aria-hidden="true"></div>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/puranic-quiz">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="quiz.js"></script><script src="app.js"></script>
 </body></html>
