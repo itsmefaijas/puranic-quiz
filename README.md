@@ -40,4 +40,4 @@ The page loads `questions.json`, so run a small server such as `npx serve .`. Te
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
